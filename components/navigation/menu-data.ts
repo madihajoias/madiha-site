@@ -15,39 +15,32 @@ export type MenuSection = {
 export const menuSections: MenuSection[] = [
   {
     id: 'leilao',
-    label: 'Leilão',
-    href: '/leilao/',
-    live: false,
+    label: 'Leilão de Joias',
+    href: '/leilao-de-joias/',
+    live: true,
     items: [
       {
-        label: 'Ver tudo em Leilão',
-        href: '/leilao/',
-        live: false,
+        label: 'Página Leilão de Joias',
+        href: '/leilao-de-joias',
+        live: true,
       },
+
       {
-        label: 'Leilão de Joias',
-        href: '/leilao/joias/',
-        live: false,
+        label: 'Último Leilão de 2026',
+        href: '/leilao-de-joias-2026/',
+        live: true,
       },
+
       {
-        label: 'Leilão de Ouro',
-        href: '/leilao/ouro/',
-        live: false,
+        label: 'Ver os 233 Lotes',
+        href: '/leilao-de-joias-2026/#catalogo',
+        live: true,
       },
+
       {
-        label: 'Leilão de Relógios',
-        href: '/leilao/relogios/',
-        live: false,
-      },
-      {
-        label: 'Leilão de Diamantes',
-        href: '/leilao/diamantes/',
-        live: false,
-      },
-      {
-        label: 'Como Funciona o Leilão',
-        href: '/leilao/como-funciona/',
-        live: false,
+        label: 'Leilão do Diamante 8,06 ct',
+        href: '/leilao-de-diamante-no-rio-de-janeiro/',
+        live: true,
       },
     ],
   },
