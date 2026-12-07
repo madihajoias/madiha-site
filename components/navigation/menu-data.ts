@@ -240,43 +240,43 @@ export const menuSections: MenuSection[] = [
       {
         label: 'Avaliação de Joias',
         href: '/avaliacao/joias/',
-        live: false,
+        live: true,
       },
 
       {
         label: 'Avaliação de Ouro',
         href: '/avaliacao/ouro/',
-        live: false,
+        live: true,
       },
 
       {
         label: 'Avaliação de Diamantes',
         href: '/avaliacao/diamantes/',
-        live: false,
+        live: true,
       },
 
       {
         label: 'Avaliação de Relógios',
         href: '/avaliacao/relogios/',
-        live: false,
+        live: true,
       },
 
       {
         label: 'Avaliação Online',
         href: '/avaliacao/online/',
-        live: false,
+        live: true,
       },
 
       {
         label: 'Avaliação em Domicílio',
         href: '/avaliacao/em-domicilio/',
-        live: false,
+        live: true,
       },
 
       {
         label: 'Avaliação com Hora Marcada',
         href: '/avaliacao/hora-marcada/',
-        live: false,
+        live: true,
       },
     ],
   },
@@ -378,19 +378,19 @@ export const menuSections: MenuSection[] = [
       {
         label: 'Barra da Tijuca',
         href: '/localizacao/barra-da-tijuca/',
-        live: false,
+        live: true,
       },
 
       {
         label: 'Vogue Square',
         href: '/localizacao/vogue-square/',
-        live: false,
+        live: true,
       },
 
       {
         label: 'Rio de Janeiro',
         href: '/localizacao/rio-de-janeiro/',
-        live: false,
+        live: true,
       },
 
       {
@@ -434,7 +434,7 @@ export const menuSections: MenuSection[] = [
       {
         label: 'Vogue Square',
         href: '/localizacao/vogue-square/',
-        live: false,
+        live: true,
       },
 
       {
@@ -506,7 +506,7 @@ export const footerMenuItems: MenuItem[] = [
   {
     label: 'Vogue Square',
     href: '/localizacao/vogue-square/',
-    live: false,
+    live: true,
   },
 
   {
