@@ -296,25 +296,25 @@ export const menuSections: MenuSection[] = [
       {
         label: 'Compra de Relógios',
         href: '/relogios/compra-de-relogios/',
-        live: true,
+        live: false,
       },
 
       {
         label: 'Avaliação de Relógios',
         href: '/relogios/avaliacao-de-relogios/',
-        live: true,
+        live: false,
       },
 
       {
         label: 'Relógios de Luxo',
         href: '/relogios/relogios-de-luxo/',
-        live: true,
+        live: false,
       },
 
       {
         label: 'Relógios para Leilão',
         href: '/relogios/relogios-para-leilao/',
-        live: true,
+        live: false,
       },
     ],
   },
@@ -334,25 +334,25 @@ export const menuSections: MenuSection[] = [
       {
         label: 'Avaliação Online',
         href: '/servicos/avaliacao-online/',
-        live: false,
+        live: true,
       },
 
       {
         label: 'Atendimento com Hora Marcada',
-        href: '/servicos/hora-marcada/',
-        live: false,
+        href: '/servicos/atendimento-com-hora-marcada/',
+        live: true,
       },
 
       {
         label: 'Avaliação em Domicílio',
         href: '/servicos/avaliacao-em-domicilio/',
-        live: false,
+        live: true,
       },
 
       {
         label: 'Atendimento no Vogue Square',
-        href: '/servicos/vogue-square/',
-        live: false,
+        href: '/servicos/atendimento-no-vogue-square/',
+        live: true,
       },
 
       {
@@ -376,21 +376,21 @@ export const menuSections: MenuSection[] = [
       },
 
       {
-        label: 'Rio de Janeiro',
-        href: '/localizacao/rio-de-janeiro/',
-        live: true,
-      },
-
-      {
         label: 'Barra da Tijuca',
         href: '/localizacao/barra-da-tijuca/',
-        live: true,
+        live: false,
       },
 
       {
         label: 'Vogue Square',
         href: '/localizacao/vogue-square/',
-        live: true,
+        live: false,
+      },
+
+      {
+        label: 'Rio de Janeiro',
+        href: '/localizacao/rio-de-janeiro/',
+        live: false,
       },
 
       {
@@ -434,7 +434,7 @@ export const menuSections: MenuSection[] = [
       {
         label: 'Vogue Square',
         href: '/localizacao/vogue-square/',
-        live: true,
+        live: false,
       },
 
       {
@@ -506,7 +506,7 @@ export const footerMenuItems: MenuItem[] = [
   {
     label: 'Vogue Square',
     href: '/localizacao/vogue-square/',
-    live: true,
+    live: false,
   },
 
   {
