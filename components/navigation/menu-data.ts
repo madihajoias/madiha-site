@@ -296,19 +296,19 @@ export const menuSections: MenuSection[] = [
       {
         label: 'Compra de Relógios',
         href: '/relogios/compra-de-relogios/',
-        live: false,
+        live: true,
       },
 
       {
         label: 'Avaliação de Relógios',
         href: '/relogios/avaliacao-de-relogios/',
-        live: false,
+        live: true,
       },
 
       {
         label: 'Relógios de Luxo',
         href: '/relogios/relogios-de-luxo/',
-        live: false,
+        live: true,
       },
 
       {
