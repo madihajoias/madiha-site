@@ -41,7 +41,7 @@ function MenuDestination({
 
   return (
     <span
-      className={`${className} cursor-default`}
+      className={`${className} cursor-help`}
       aria-disabled="true"
       title="Página em preparação"
     >
@@ -74,9 +74,7 @@ export default function DesktopMenu({
       }`}
       aria-hidden={!open}
     >
-      {/* =========================================
-          OVERLAY
-      ========================================== */}
+      {/* OVERLAY */}
 
       <button
         type="button"
@@ -89,9 +87,7 @@ export default function DesktopMenu({
         }`}
       />
 
-      {/* =========================================
-          SIDEBAR PRINCIPAL
-      ========================================== */}
+      {/* SIDEBAR PRINCIPAL */}
 
       <aside
         className={`absolute inset-y-0 left-0 z-[3] flex w-[390px] flex-col bg-[#FCFAF7] shadow-[20px_0_60px_rgba(26,12,14,0.10)] transition-transform duration-[520ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
@@ -105,8 +101,6 @@ export default function DesktopMenu({
           aria-label="Categorias principais"
           className="flex h-full flex-col px-12 pb-9 pt-10"
         >
-          {/* FECHAR */}
-
           <button
             type="button"
             onClick={onClose}
@@ -119,8 +113,6 @@ export default function DesktopMenu({
 
             Fechar
           </button>
-
-          {/* CATEGORIAS */}
 
           <div className="flex flex-col gap-[3px]">
             {menuSections.map(
@@ -166,8 +158,6 @@ export default function DesktopMenu({
             )}
           </div>
 
-          {/* RODAPÉ DA PRIMEIRA SIDEBAR */}
-
           <div className="mt-auto border-t border-[#5A1017]/10 pt-6">
             {footerMenuItems.map(
               (item) => (
@@ -184,9 +174,7 @@ export default function DesktopMenu({
         </nav>
       </aside>
 
-      {/* =========================================
-          SEGUNDA SIDEBAR
-      ========================================== */}
+      {/* SEGUNDA SIDEBAR */}
 
       <aside
         className={`absolute inset-y-0 left-[390px] z-[2] w-[590px] max-w-[calc(100vw-390px)] overflow-hidden border-l border-[#5A1017]/10 bg-[#FCFAF7] shadow-[22px_0_70px_rgba(26,12,14,0.12)] transition-[transform,opacity] duration-[520ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
@@ -206,8 +194,6 @@ export default function DesktopMenu({
               }
               className="mx-auto max-w-[470px]"
             >
-              {/* CABEÇALHO DO SUBMENU */}
-
               <div className="mb-8 flex items-end justify-between gap-8">
                 <div>
                   <p className="mb-2 text-[9px] uppercase tracking-[0.28em] text-[#A1886B]">
@@ -234,8 +220,6 @@ export default function DesktopMenu({
               </div>
 
               <div className="h-px w-full bg-[#5A1017]/10" />
-
-              {/* LINKS DO SUBMENU */}
 
               <div className="grid grid-cols-1 py-5">
                 {activeSection.items
@@ -269,8 +253,6 @@ export default function DesktopMenu({
                     )
                   )}
               </div>
-
-              {/* BLOCO INSTITUCIONAL */}
 
               <div className="mt-8 rounded-[2px] bg-[linear-gradient(135deg,rgba(247,243,240,.96),rgba(229,211,183,.62))] px-7 py-8">
                 <p className="text-[9px] uppercase tracking-[0.26em] text-[#98764A]">

@@ -14,38 +14,6 @@ export type MenuSection = {
 
 export const menuSections: MenuSection[] = [
   {
-    id: 'leilao',
-    label: 'Leilão de Joias',
-    href: '/leilao-de-joias/',
-    live: true,
-    items: [
-      {
-        label: 'Página Leilão de Joias',
-        href: '/leilao-de-joias',
-        live: true,
-      },
-
-      {
-        label: 'Último Leilão de 2026',
-        href: '/leilao-de-joias-2026/',
-        live: true,
-      },
-
-      {
-        label: 'Ver os 233 Lotes',
-        href: '/leilao-de-joias-2026/#catalogo',
-        live: true,
-      },
-
-      {
-        label: 'Leilão do Diamante 8,06 ct',
-        href: '/leilao-de-diamante-no-rio-de-janeiro/',
-        live: true,
-      },
-    ],
-  },
-
-  {
     id: 'ouro',
     label: 'Ouro',
     href: '/ouro/',
@@ -56,49 +24,41 @@ export const menuSections: MenuSection[] = [
         href: '/ouro/',
         live: false,
       },
-
       {
         label: 'Compra de Ouro',
         href: '/ouro/compra-de-ouro/',
         live: true,
       },
-
       {
         label: 'Avaliação de Ouro',
         href: '/ouro/avaliacao-de-ouro/',
         live: true,
       },
-
       {
         label: 'Cotação do Ouro',
         href: '/ouro/cotacao-do-ouro/',
         live: true,
       },
-
       {
         label: 'Calculadora de Ouro',
         href: '/ouro/calculadora-de-ouro/',
         live: true,
       },
-
       {
         label: 'Ouro 24k',
         href: '/ouro/ouro-24k/',
         live: true,
       },
-
       {
         label: 'Ouro 18k',
         href: '/ouro/ouro-18k/',
         live: true,
       },
-
       {
         label: 'Lingotes e Barras',
         href: '/ouro/lingotes-e-barras/',
         live: true,
       },
-
       {
         label: 'Loja de Ouro Perto de Mim',
         href: '/ouro/loja-de-ouro-perto-de-mim/',
@@ -118,43 +78,36 @@ export const menuSections: MenuSection[] = [
         href: '/joias/',
         live: false,
       },
-
       {
         label: 'Compra de Joias',
         href: '/joias/compra-de-joias/',
         live: true,
       },
-
       {
         label: 'Avaliação de Joias',
         href: '/joias/avaliacao-de-joias/',
         live: true,
       },
-
       {
         label: 'Calculadora de Joias',
         href: '/joias/calculadora-de-joias/',
         live: true,
       },
-
       {
         label: 'Compra de Joias Antigas',
         href: '/joias/compra-de-joias-antigas/',
         live: true,
       },
-
       {
         label: 'Compra de Diamantes e Brilhantes',
         href: '/joias/compra-de-diamantes-e-brilhantes/',
         live: true,
       },
-
       {
         label: 'Avaliação de Diamantes Lapidados',
         href: '/joias/avaliacao-de-diamantes-lapidados/',
         live: true,
       },
-
       {
         label: 'Joias para Leilão',
         href: '/joias/joias-para-leilao/',
@@ -164,63 +117,64 @@ export const menuSections: MenuSection[] = [
   },
 
   {
-    id: 'joalheria',
-    label: 'Joalheria',
-    href: '/joalheria/',
+    id: 'prata',
+    label: 'Prata',
+    href: '/prata/',
     live: false,
     items: [
       {
-        label: 'Ver toda a Joalheria',
-        href: '/joalheria/',
+        label: 'Ver tudo em Prata',
+        href: '/prata/',
         live: false,
       },
-
       {
-        label: 'Coleções',
-        href: '/joalheria/colecoes/',
+        label: 'Compra de Prata',
+        href: '/prata/compra-de-prata/',
         live: false,
       },
-
       {
-        label: 'Anéis',
-        href: '/joalheria/aneis/',
+        label: 'Avaliação de Prata',
+        href: '/prata/avaliacao-de-prata/',
         live: false,
       },
-
       {
-        label: 'Alianças',
-        href: '/joalheria/aliancas/',
+        label: 'Compra de Joias em Prata',
+        href: '/prata/compra-de-joias-em-prata/',
         live: false,
       },
-
       {
-        label: 'Colares',
-        href: '/joalheria/colares/',
+        label: 'Compra de Antiguidades em Prata',
+        href: '/prata/compra-de-antiguidades-em-prata/',
         live: false,
       },
+    ],
+  },
 
+  {
+    id: 'leilao',
+    label: 'Leilão de Joias',
+    href: '/leilao-de-joias/',
+    live: true,
+    items: [
       {
-        label: 'Pulseiras',
-        href: '/joalheria/pulseiras/',
-        live: false,
+        label: 'Leilão de Joias',
+        href: '/leilao-de-joias',
+        live: true,
       },
-
       {
-        label: 'Brincos',
-        href: '/joalheria/brincos/',
-        live: false,
+        label: 'Último Leilão de 2026',
+        href: '/leilao-de-joias-2026/',
+        live: true,
       },
-
       {
-        label: 'Alta Joalheria',
-        href: '/joalheria/alta-joalheria/',
-        live: false,
+        label: 'Ver os 233 Lotes',
+        href: '/leilao-de-joias-2026/#catalogo',
+        live: true,
       },
-
       {
-        label: 'Sob Medida',
-        href: '/joalheria/sob-medida/',
-        live: false,
+        label: 'Leilão do Diamante 8,06 ct',
+        href: '/leilao-de-diamante-no-rio-de-janeiro/',
+        live: true,
       },
     ],
   },
@@ -236,43 +190,36 @@ export const menuSections: MenuSection[] = [
         href: '/avaliacao/',
         live: false,
       },
-
       {
         label: 'Avaliação de Joias',
         href: '/avaliacao/joias/',
         live: true,
       },
-
       {
         label: 'Avaliação de Ouro',
         href: '/avaliacao/ouro/',
         live: true,
       },
-
       {
         label: 'Avaliação de Diamantes',
         href: '/avaliacao/diamantes/',
         live: true,
       },
-
       {
         label: 'Avaliação de Relógios',
         href: '/avaliacao/relogios/',
         live: true,
       },
-
       {
         label: 'Avaliação Online',
         href: '/avaliacao/online/',
         live: true,
       },
-
       {
         label: 'Avaliação em Domicílio',
         href: '/avaliacao/em-domicilio/',
         live: true,
       },
-
       {
         label: 'Avaliação com Hora Marcada',
         href: '/avaliacao/hora-marcada/',
@@ -292,25 +239,21 @@ export const menuSections: MenuSection[] = [
         href: '/relogios/',
         live: false,
       },
-
       {
         label: 'Compra de Relógios',
         href: '/relogios/compra-de-relogios/',
         live: true,
       },
-
       {
         label: 'Avaliação de Relógios',
         href: '/relogios/avaliacao-de-relogios/',
         live: true,
       },
-
       {
         label: 'Relógios de Luxo',
         href: '/relogios/relogios-de-luxo/',
         live: true,
       },
-
       {
         label: 'Relógios para Leilão',
         href: '/relogios/relogios-para-leilao/',
@@ -330,31 +273,31 @@ export const menuSections: MenuSection[] = [
         href: '/servicos/',
         live: false,
       },
-
       {
         label: 'Avaliação Online',
         href: '/servicos/avaliacao-online/',
         live: true,
       },
-
       {
         label: 'Atendimento com Hora Marcada',
         href: '/servicos/atendimento-com-hora-marcada/',
         live: true,
       },
-
       {
         label: 'Avaliação em Domicílio',
         href: '/servicos/avaliacao-em-domicilio/',
         live: true,
       },
-
       {
         label: 'Atendimento no Vogue Square',
         href: '/servicos/atendimento-no-vogue-square/',
         live: true,
       },
-
+      {
+        label: 'Cautela de Penhor da Caixa',
+        href: '/servicos/cautela-de-penhor-da-caixa/',
+        live: false,
+      },
       {
         label: 'Segurança e Privacidade',
         href: '/servicos/seguranca-e-privacidade/',
@@ -374,25 +317,21 @@ export const menuSections: MenuSection[] = [
         href: '/localizacao/',
         live: false,
       },
-
       {
         label: 'Barra da Tijuca',
         href: '/localizacao/barra-da-tijuca/',
         live: true,
       },
-
       {
         label: 'Vogue Square',
         href: '/localizacao/vogue-square/',
         live: true,
       },
-
       {
         label: 'Rio de Janeiro',
         href: '/localizacao/rio-de-janeiro/',
         live: true,
       },
-
       {
         label: 'Loja de Ouro Perto de Mim',
         href: '/ouro/loja-de-ouro-perto-de-mim/',
@@ -412,31 +351,26 @@ export const menuSections: MenuSection[] = [
         href: '/madiha-maison/sobre/',
         live: false,
       },
-
       {
         label: 'Nossa Expertise',
         href: '/madiha-maison/expertise/',
         live: false,
       },
-
       {
         label: 'Joalheria Madiha',
         href: '/joalheria/',
         live: false,
       },
-
       {
         label: 'Segurança e Privacidade',
         href: '/madiha-maison/seguranca-e-privacidade/',
         live: false,
       },
-
       {
         label: 'Vogue Square',
         href: '/localizacao/vogue-square/',
         live: true,
       },
-
       {
         label: 'Contato',
         href: '/madiha-maison/contato/',
@@ -456,37 +390,31 @@ export const menuSections: MenuSection[] = [
         href: '/news/',
         live: false,
       },
-
       {
         label: 'Ouro',
         href: '/news/ouro/',
         live: false,
       },
-
       {
         label: 'Joias',
         href: '/news/joias/',
         live: false,
       },
-
       {
         label: 'Joalheria',
         href: '/news/joalheria/',
         live: false,
       },
-
       {
         label: 'Relógios',
         href: '/news/relogios/',
         live: false,
       },
-
       {
         label: 'Leilões',
         href: '/news/leiloes/',
         live: false,
       },
-
       {
         label: 'Mercado',
         href: '/news/mercado/',
@@ -502,13 +430,11 @@ export const footerMenuItems: MenuItem[] = [
     href: '/madiha-maison/contato/',
     live: false,
   },
-
   {
     label: 'Vogue Square',
     href: '/localizacao/vogue-square/',
     live: true,
   },
-
   {
     label: 'Segurança e Privacidade',
     href: '/madiha-maison/seguranca-e-privacidade/',
