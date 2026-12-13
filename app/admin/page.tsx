@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 
 import { createClient } from '@/lib/supabase/server';
+import { logout } from './logout/actions';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -276,6 +277,7 @@ export default async function AdminPage() {
    * NULL = custo ainda não confirmado.
    * 0 = custo confirmado como zero.
    */
+
   const semCusto =
     lots.filter((lot) => {
       const cost =
@@ -409,25 +411,38 @@ export default async function AdminPage() {
     <main className="min-h-screen bg-[#F7F3EF] px-6 pb-16 pt-24 md:pt-28">
       <div className="mx-auto max-w-7xl">
         <header className="border-b border-[#5A1017]/10 pb-8">
-          <p className="text-[10px] uppercase tracking-[0.28em] text-[#A1845C]">
-            Madiha Maison
-          </p>
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
+            <div>
+              <p className="text-[10px] uppercase tracking-[0.28em] text-[#A1845C]">
+                Madiha Maison
+              </p>
 
-          <h1 className="mt-4 font-[Georgia] text-4xl font-normal text-[#4F1720] md:text-5xl">
-            Administrativo
-          </h1>
+              <h1 className="mt-4 font-[Georgia] text-4xl font-normal text-[#4F1720] md:text-5xl">
+                Administrativo
+              </h1>
 
-          <p className="mt-4 text-sm font-light text-[#6E6061]">
-            Bem-vindo,{' '}
-            <strong className="font-medium text-[#4F1720]">
-              {profile.full_name}
-            </strong>
-            .
-          </p>
+              <p className="mt-4 text-sm font-light text-[#6E6061]">
+                Bem-vindo,{' '}
+                <strong className="font-medium text-[#4F1720]">
+                  {profile.full_name}
+                </strong>
+                .
+              </p>
 
-          <p className="mt-2 text-[9px] uppercase tracking-[0.16em] text-[#9A8B8C]">
-            Perfil: {profile.role}
-          </p>
+              <p className="mt-2 text-[9px] uppercase tracking-[0.16em] text-[#9A8B8C]">
+                Perfil: {profile.role}
+              </p>
+            </div>
+
+            <form action={logout}>
+              <button
+                type="submit"
+                className="inline-flex min-h-[42px] items-center justify-center border border-[#5A1017]/15 bg-white px-6 text-[9px] font-semibold uppercase tracking-[0.17em] text-[#5A1017] transition-colors hover:border-[#5A1017]/30 hover:bg-[#FCFAF7]"
+              >
+                Sair
+              </button>
+            </form>
+          </div>
         </header>
 
         {/* INDICADORES PRINCIPAIS */}
